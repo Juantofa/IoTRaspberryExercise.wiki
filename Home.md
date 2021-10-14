@@ -13,8 +13,21 @@ Ahora bien, para realizar este taller necesitaremos seguir los siguientes pasos
 2. Crear un nuevo Centro de IoT. Para esto busca Centro de IoT y luego selecciona crear
 ![Imagen 1](https://i.ibb.co/fVRfmFx/Captura-de-pantalla-de-2021-10-13-22-31-54.png)
 ![Imagen 2](https://i.ibb.co/WtYmw89/Captura-de-pantalla-de-2021-10-13-22-35-33.png)
- * sadasdas
- * sadas
+  * Seleccionar la suscripción que se usará, en este caso será Azure for students
+  * Seleccionar grupo de recursos, si no existe crear uno
+  * Seleccionar nombre del centro de IoT
+  * Seleccionar la región
+3. Configurar datos de acceso, capacidad y oprimir el botón crear
+4. Buscar la sección de dispositivos de IoT y oprimir en Añadir dispositivo
+![Imagen](https://i.ibb.co/yNmFSHJ/Captura-de-pantalla-de-2021-10-13-22-48-15.png)
+5. En esta ventana, escribir el nombre del dispositivo y dejar la configuración por defecto
+![](https://i.ibb.co/9Wb2c7h/Captura-de-pantalla-de-2021-10-13-22-49-36.png)
+6. Después de crear el dispositivo, saldrá esta ventana. Copiar la cadena de conexión principal
+![](https://i.ibb.co/9Wb2c7h/Captura-de-pantalla-de-2021-10-13-22-49-36.png)
+7. Abrir el [simulador de Raspberry PI](https://azure-samples.github.io/raspberry-pi-web-simulator/#GetStarted)
+8. En la línea con la constante connectionString, eliminar su contenido y pegar la cadena de conexión principal anteriormente copiada
+![](https://docs.microsoft.com/en-us/azure/iot-hub/media/iot-hub-raspberry-pi-web-simulator/1-connectionstring.png)
+9. En la consola escribir npm start
 ## Pruebas de funcionamiento.
 ## Desarrollo y Análisis del sistema.
 ### Sensores. 
