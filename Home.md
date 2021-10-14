@@ -10,7 +10,7 @@ Con estos pasos, usted ya habrá registrado su cuenta como estudiantil y tendrá
 
 Ahora bien, para realizar este taller necesitaremos seguir los siguientes pasos
 1. Ingresar al [portal de Azure](https://portal.azure.com/)
-2. Crear un nuevo Centro de IoT![Imagen 1](https://ibb.co/RGnfLbD)
+2. Crear un nuevo Centro de IoT![Imagen 1](https://i.ibb.co/fVRfmFx/Captura-de-pantalla-de-2021-10-13-22-31-54.png)
 ## Pruebas de funcionamiento.
 ## Desarrollo y Análisis del sistema.
 ### Sensores. 
