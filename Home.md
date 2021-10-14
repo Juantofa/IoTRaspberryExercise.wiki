@@ -29,6 +29,10 @@ Ahora bien, para realizar este taller necesitaremos seguir los siguientes pasos
 ![](https://docs.microsoft.com/en-us/azure/iot-hub/media/iot-hub-raspberry-pi-web-simulator/1-connectionstring.png)
 9. En la consola escribir npm start
 ## Pruebas de funcionamiento.
+
+Para corroborar que está funcionando nuestra implementación, hay que revisar que el led esté prendiendo y apagando cada 2 segundos y además, que en la consola del simulador se generen logs de los mensajes que se mandan al servidor de IoT de lo que el sensor está midiendo en dicho momento
+![](https://i.ibb.co/yQs5CQr/Captura-de-pantalla-de-2021-10-13-23-00-19.png)
+
 ## Desarrollo y Análisis del sistema.
 ### Sensores. 
 Se hace uso de un sensor BME280 el cual integra en un solo dispositivo sensores de presión atmosférica, temperatura y humedad relativa. Este sensor ofrece datos precisos y un bajo consumo, perfecto para usar en microcontroladores. Gracias a sus características, suele ser usado en dispositivos que necesitan especialmente de medición de altura como los barómetros o incluso algunos drones. De igual forma, se puede usar en medición para hogares con la domótica, o el monitoreo general de las medidas mencionadas anteriormente.
@@ -54,3 +58,4 @@ El protocolo de aplicación en este caso es MQTT y es el protocolo encargado de 
 ### Análisis de los datos.
 Cada vez que el LED parpadea se envía un mensaje al portal IoT de Azure. De momento, como no se ha conectado con un servicio de almacenamiento como una Base de Datos, no se puede acceder directamente al contenido de este de una forma visual. Sin embargo, sí se puede ver lo que se envía desde la simulación gracias a los logs que va guardando la ejecución. Así, se tiene como información un ID del mensaje, un ID del dispositivo (en este caso el cliente Web de la Raspberry Pi), la temperatura y la humedad.
 ## Conclusión.
+Se concluye que la plataforma de Azure ofrece muchas herramientas en torno a la tecnología de IoT, mediante sus servicios se puede implementar soluciones de IoT de manera simulada y manera real mediante diferentes lenguajes de programación como Javascript. La plataforma funciona con diferentes tipos de sensores y tiene un rendimiento óptimo
