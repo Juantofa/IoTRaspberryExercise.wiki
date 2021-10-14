@@ -1,0 +1,30 @@
+# Conectando una Raspberry Pi simulada con Azure IoT Hub.
+## Descripción.
+Esta wiki tiene como objetivo explicar y guiar paso a paso la implementación y uso del simulador online de Raspberry PI ofrecido por Microsoft Azure y su respectiva conexión con el servicio Cloud de Azure para IoT, IoT Hub. Para realizar esta implementación es necesario tener conocimientos en Javascript, más específicamente NodeJS y una cuenta con créditos en Azure para poder crear el IoT Hub de manera correcta.
+## Procedimiento de implementación.
+## Pruebas de funcionamiento.
+## Desarrollo y Análisis del sistema.
+### Sensores. 
+Se hace uso de un sensor BME280 el cual integra en un solo dispositivo sensores de presión atmosférica, temperatura y humedad relativa. Este sensor ofrece datos precisos y un bajo consumo, perfecto para usar en microcontroladores. Gracias a sus características, suele ser usado en dispositivos que necesitan especialmente de medición de altura como los barómetros o incluso algunos drones. De igual forma, se puede usar en medición para hogares con la domótica, o el monitoreo general de las medidas mencionadas anteriormente.
+### Sistemas embebidos.
+Se tiene como Hardware una Raspberry Pi 3 model B, la cual cuenta principalmente con 4 entradas USB para conectar, por ejemplo, periféricos, 1 puerto Ethernet para conectarse a Internet, 1 puerto HDMI capaz de transmitir a 1080p30, 1 entrada de alimentación micro-USB y 1 salida de Audio. Este Hardware es capaz de correr un Sistema Operativo en tiempo real y cuenta con conexiones inalámbricas como WiFi y Bluetooth. 
+
+En cuanto al Software, aunque la Raspberry Pi 3 es capaz de correr sistemas operativos como Windows o Linux, la forma más óptima de utilizarla es con el SO propio de la compañía, Raspberry Pi OS por lo que seguramente se use dicho SO que, de hecho, puede venir preinstalado en una microSD por parte de la misma compañía.
+### Conectividad.
+La Raspberry Pi 3 cuenta con las siguientes conexiones físicas:
+* 40 pines GPIO
+* 4 entradas USB
+* 1 puerto de Ethernet
+* 1 puerto HDMI
+* 1 salida de audio 3.5mm
+* 1 puerto para cámara de Raspberry
+* 1 puerto para display de Raspberry
+
+Además cuenta con un chip BCM43438 que le permite conectarse a WiFi y Bluetooth de forma integrada
+
+El protocolo de comunicación que se usa en la práctica es el i2c, el cual es un bus de comunicaciones entre circuitos con el que cuenta la Raspberry Pi 3. Gracias a este protocolo es posible conectar la Raspberry Pi al sensor BME280 en este caso, con la dirección por defecto
+
+El protocolo de aplicación en este caso es MQTT y es el protocolo encargado de enviar y recibir mensajes con Azure y permite hacerlo mediante código en lenguaje Python o mediante JavaScript como en este caso
+### Análisis de los datos.
+Cada vez que el LED parpadea se envía un mensaje al portal IoT de Azure. De momento, como no se ha conectado con un servicio de almacenamiento como una Base de Datos, no se puede acceder directamente al contenido de este de una forma visual. Sin embargo, sí se puede ver lo que se envía desde la simulación gracias a los logs que va guardando la ejecución. Así, se tiene como información un ID del mensaje, un ID del dispositivo (en este caso el cliente Web de la Raspberry Pi), la temperatura y la humedad.
+## Conclusión.
