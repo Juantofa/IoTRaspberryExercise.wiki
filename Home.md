@@ -2,6 +2,15 @@
 ## Descripción.
 Esta wiki tiene como objetivo explicar y guiar paso a paso la implementación y uso del simulador online de Raspberry PI ofrecido por Microsoft Azure y su respectiva conexión con el servicio Cloud de Azure para IoT, IoT Hub. Para realizar esta implementación es necesario tener conocimientos en Javascript, más específicamente NodeJS y una cuenta con créditos en Azure para poder crear el IoT Hub de manera correcta.
 ## Procedimiento de implementación.
+Para realizar la implementación de este laboratorio, es necesario contar con una cuenta de Azure con créditos disponibles. En este caso se realiza mediante una cuenta de Azure estudiantil la cual se obtiene de la siguiente manera:
+1. Ingresar al [siguiente enlace](https://azure.microsoft.com/es-es/free/students/)
+2. Registrarse con su cuenta estudiantil
+3. Activar su cuenta mediante un correo de confirmación
+Con estos pasos, usted ya habrá registrado su cuenta como estudiantil y tendrá 100$ en créditos para usar en el portal.
+
+Ahora bien, para realizar este taller necesitaremos seguir los siguientes pasos
+1. Ingresar al [portal de Azure](https://portal.azure.com/)
+2. Crear un nuevo Centro de IoT![Imagen 1](https://ibb.co/RGnfLbD)
 ## Pruebas de funcionamiento.
 ## Desarrollo y Análisis del sistema.
 ### Sensores. 
